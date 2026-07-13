@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Support — Nautical Ops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+body{background:#fff;color:#1e3a5f;font-family:'Mulish',sans-serif;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+a{color:#1e3a5f;text-decoration:underline;}a:hover{color:#152d4a;}
+:root{--navy:#1e3a5f;--gold:#c9a227;--border:#e2e8f0;--muted:#1e3a5f;--bg:#f7f8fa;}
+.nav{background:#fff;border-bottom:1px solid var(--border);padding:0 80px;height:60px;display:flex;align-items:center;justify-content:space-between;}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.nav-logo-name{font-family:'Secular One',sans-serif;font-size:17px;font-weight:600;color:var(--navy);}
+.nav-back{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:5px;transition:color .15s;text-decoration:none;}
+.nav-back:hover{color:var(--navy);}
+.hero{text-align:center;padding:72px 80px 56px;background:#fff;}
+.hero h1{font-family:'Secular One',sans-serif;font-size:clamp(32px,5vw,52px);font-weight:600;color:var(--navy);margin-bottom:14px;letter-spacing:-.02em;}
+.hero p{font-size:17px;color:var(--muted);max-width:480px;margin:0 auto;}
+.cards-wrap{padding:16px 80px 72px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:960px;margin:0 auto;}
+.contact-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:32px 28px;transition:border-color .2s,box-shadow .2s;}
+.contact-card:hover{border-color:#4a6fa5;box-shadow:0 8px 28px rgba(30,58,95,.07);}
+.card-icon{width:44px;height:44px;background:var(--bg);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+.card-icon svg{width:22px;height:22px;color:var(--navy);}
+.card-title{font-size:17px;font-weight:600;color:var(--navy);margin-bottom:8px;}
+.card-desc{font-size:14px;color:var(--muted);line-height:1.65;margin-bottom:16px;}
+.card-link{display:inline-flex;align-items:center;gap:5px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1.5px solid rgba(30,58,95,.25);padding-bottom:1px;transition:border-color .15s;}
+.card-link:hover{border-color:var(--navy);}
+.faq-q.open .faq-icon::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0;}
+footer{background:var(--navy);padding:32px 80px;}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.28);}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:12px;color:rgba(255,255,255,.4);text-decoration:none;transition:color .15s;}
+.footer-links a:hover{color:#fff;}
+@media(max-width:1024px){.nav,.hero,.cards-wrap,footer{padding-left:40px;padding-right:40px;}}
+@media(max-width:768px){.nav,.hero,.cards-wrap,footer{padding-left:24px;padding-right:24px;}.cards-wrap{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="/" class="nav-logo">
+    <svg width="26" height="26" viewBox="0 0 36 36" fill="none"><path d="M6 26 Q6 30 18 31 Q30 30 30 26 L28 18 L8 18 Z" stroke="#c9a227" stroke-width="1.8" stroke-linejoin="round"/><rect x="11" y="12" width="14" height="7" rx="1.5" stroke="#c9a227" stroke-width="1.8"/><line x1="18" y1="5" x2="18" y2="12" stroke="#c9a227" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="4" r="1.8" fill="#c9a227"/></svg>
+    <span class="nav-logo-name">Nautical Ops</span>
+  </a>
+  <a href="/" class="nav-back">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Back to home
+  </a>
+</nav>
+
+<section class="hero">
+  <h1>How can we help?</h1>
+  <p>We're here for you. Get in touch and we'll respond as quickly as we can.</p>
+</section>
+
+<div class="cards-wrap">
+  <div class="contact-card">
+    <div class="card-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </div>
+    <div class="card-title">Email Support</div>
+    <p class="card-desc">Send us your question or issue and we'll get back to you within 2 business days.</p>
+    <a href="mailto:support@nautical-ops.com" class="card-link">support@nautical-ops.com</a>
+  </div>
+  <div class="contact-card">
+    <div class="card-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    </div>
+    <div class="card-title">Refund Requests</div>
+    <p class="card-desc">All purchases are made through Apple. Refund requests must be submitted directly via Apple's portal.</p>
+    <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener" class="card-link">reportaproblem.apple.com ↗</a>
+  </div>
+  <div class="contact-card">
+    <div class="card-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+    </div>
+    <div class="card-title">Manage Subscription</div>
+    <p class="card-desc">To cancel or change your plan, go to your Apple ID subscription settings on your device.</p>
+    <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener" class="card-link">Manage in App Store ↗</a>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">© 2026 Nautical Ops · The Lumen Digital</span>
+    <div class="footer-links">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms-and-conditions">Terms & Conditions</a>
+      <a href="/refund-policy">Refund Policy</a>
+      <a href="/support">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

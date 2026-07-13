@@ -1,0 +1,7 @@
+*.mov
+*.mp4
+*.jpg
+*.jpeg
+*.png
+.DS_Store
+node_modules
